@@ -1,0 +1,7 @@
+{
+  "name": "Ai Photo Booth",
+  "description": "An AI Photo Booth generating 10 occupation styles using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
